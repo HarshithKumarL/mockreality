@@ -1,0 +1,79 @@
+{
+  "name": "mockreality",
+  "version": "0.1.0",
+  "description": "Generate synthetic API mock responses and testing edge cases locally.",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mock",
+    "mock-data",
+    "mock-generator",
+    "api-mocking",
+    "test-data",
+    "test-fixtures",
+    "testing",
+    "fixtures",
+    "json",
+    "edge-cases",
+    "boundary-testing",
+    "synthetic-data",
+    "typescript",
+    "frontend-testing",
+    "vitest",
+    "jest",
+    "msw"
+  ],
+  "scripts": {
+    "dev": "tsup --watch",
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "validate": "npm run lint && npm run format:check && npm run typecheck && npm run test:coverage && npm run build",
+    "benchmark": "npm run build && node benchmarks/run.mjs",
+    "verify:consumers": "npm run build && npm pack --silent && node scripts/verify-consumers.mjs mockreality-0.1.0.tgz",
+    "prepublishOnly": "npm run validate"
+  },
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@types/node": "^24.10.4",
+    "@vitest/coverage-v8": "^4.0.16",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.2",
+    "prettier": "^3.7.4",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.50.1",
+    "vitest": "^4.0.16"
+  }
+}
