@@ -13,20 +13,22 @@ npm publish --dry-run
 
 Do not publish until the package name, version, documentation, and archive contents are verified.
 
-## Create a GitHub repository
+## Configure the existing GitHub repository
 
-Create the repository using the GitHub website or GitHub CLI. Then configure this local repository:
+The project repository is:
+
+https://github.com/HarshithKumarL/mockreality
+
+The local `origin` remote already points to this repository. For a fresh clone, verify or configure it with:
 
 ```bash
 git init
 git add .
 git commit -m "chore: prepare MockReality 0.1.0"
 git branch -M main
-git remote add origin <your-github-repository-url>
+git remote add origin https://github.com/HarshithKumarL/mockreality.git
 git push -u origin main
 ```
-
-No remote is configured in this workspace.
 
 ## npm account
 
@@ -39,7 +41,7 @@ No remote is configured in this workspace.
 npm view mockreality version
 ```
 
-At preparation time, `mockreality` was not registered. A 404 result is a conflict-free availability indication, not a reservation.
+The registry lookup returned 404, indicating `mockreality` was not registered at the time checked. This is not a reservation; recheck before publishing.
 
 ## Trusted publishing
 

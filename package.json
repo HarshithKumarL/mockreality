@@ -1,7 +1,7 @@
 {
   "name": "mockreality",
   "version": "0.1.0",
-  "description": "Generate synthetic API mock responses and testing edge cases locally.",
+  "description": "Generate scenario-based mock data and edge-case test fixtures from real API responses.",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -27,6 +27,7 @@
     "node": ">=20"
   },
   "keywords": [
+    "mockreality",
     "mock",
     "mock-data",
     "mock-generator",
@@ -40,6 +41,8 @@
     "boundary-testing",
     "synthetic-data",
     "typescript",
+    "javascript",
+    "react",
     "frontend-testing",
     "vitest",
     "jest",
@@ -61,9 +64,20 @@
     "verify:consumers": "npm run build && npm pack --silent && node scripts/verify-consumers.mjs mockreality-0.1.0.tgz",
     "prepublishOnly": "npm run validate"
   },
-  "author": "",
+  "author": {
+    "name": "HarshithKumarL",
+    "url": "https://github.com/HarshithKumarL"
+  },
   "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HarshithKumarL/mockreality.git"
+  },
+  "homepage": "https://github.com/HarshithKumarL/mockreality#readme",
+  "bugs": {
+    "url": "https://github.com/HarshithKumarL/mockreality/issues"
+  },
   "devDependencies": {
     "@eslint/js": "^9.39.2",
     "@types/node": "^24.10.4",

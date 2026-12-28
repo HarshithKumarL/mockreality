@@ -6,7 +6,7 @@ MockReality creates framework-independent synthetic test responses from an exist
 
 MockReality infers observations from one response. It cannot discover a complete backend contract and cannot guarantee that every generated scenario is valid.
 
-[Getting started](docs/getting-started.md) · [API reference](docs/api-reference.md) · [Scenarios](docs/scenarios.md) · [Integrations](docs/integrations.md)
+[Getting started](https://github.com/HarshithKumarL/mockreality/blob/main/docs/getting-started.md) · [API reference](https://github.com/HarshithKumarL/mockreality/blob/main/docs/api-reference.md) · [Scenarios](https://github.com/HarshithKumarL/mockreality/blob/main/docs/scenarios.md) · [Integrations](https://github.com/HarshithKumarL/mockreality/blob/main/docs/integrations.md) · [GitHub repository](https://github.com/HarshithKumarL/mockreality)
 
 ## Why MockReality
 
