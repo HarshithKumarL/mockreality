@@ -86,7 +86,7 @@
     "eslint": "^9.39.2",
     "prettier": "^3.7.4",
     "tsup": "^9.0.0",
-    "typescript": "^5.9.3",
+    "typescript": "^7.1.2",
     "typescript-eslint": "^8.50.1",
     "vitest": "^4.0.16"
   }
